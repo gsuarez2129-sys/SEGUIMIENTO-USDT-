@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Seguimiento Documental - INSNSB USDT",
+  "description": "Sistema interno de gestión, control y semaforización de documentos y trámites de la Unidad de Soporte de Diagnóstico y Tratamiento del Instituto Nacional de Salud del Niño San Borja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
